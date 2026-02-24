@@ -1,1 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Политика конфиденциальности — FunPay Boost</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
+  :root {
+    --bg: #0b0b14;
+    --card: #0f0f1c;
+    --border: #1e1e32;
+    --accent: #ff9000;
+    --text: #e8eaf6;
+    --muted: #7070a0;
+    --mono: 'Courier New', monospace;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 15px;
+    line-height: 1.8;
+    padding: 0;
+    margin: 0;
+  }
+
+  .top-bar {
+    background: #0d0d1a;
+    border-bottom: 1px solid var(--border);
+    padding: 14px 40px;
+    display: flex; align-items: center; gap: 12px;
+  }
+  .top-bar .logo {
+    font-family: var(--mono); font-size: 16px; font-weight: bold;
+  }
+  .top-bar .logo em { color: var(--accent); font-style: normal; }
+  .top-bar .doc-type {
+    font-family: var(--mono); font-size: 11px; color: var(--muted);
+    border: 1px solid var(--border); padding: 2px 10px; border-radius: 20px;
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 40px 80px;
+  }
+
+  h1 {
+    font-family: var(--mono);
+    font-size: 22px; font-weight: bold;
+    color: var(--accent); margin-bottom: 6px;
+  }
+  .meta {
+    font-family: var(--mono); font-size: 11px; color: var(--muted);
+    margin-bottom: 36px; padding-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  h2 {
+    font-family: var(--mono);
+    font-size: 13px; font-weight: bold;
+    color: var(--accent); text-transform: uppercase;
+    letter-spacing: 1.5px; margin: 36px 0 14px;
+    padding-left: 12px;
+    border-left: 3px solid var(--accent);
+  }
+
+  p { margin-bottom: 14px; color: var(--text); }
+
+  ul {
+    margin: 0 0 14px 0; padding: 0;
+    list-style: none;
+  }
+  ul li {
+    padding: 5px 0 5px 20px;
+    position: relative; color: var(--text);
+  }
+  ul li::before {
+    content: '—';
+    position: absolute; left: 0;
+    color: var(--accent); font-family: var(--mono);
+  }
+
+  .highlight-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin: 20px 0;
+    font-family: var(--mono); font-size: 13px;
+    color: var(--text); line-height: 1.7;
+  }
+
+  .contact-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-top: 24px;
+    font-family: var(--mono); font-size: 13px;
+  }
+  .contact-box a { color: var(--accent); text-decoration: none; }
+  .contact-box a:hover { text-decoration: underline; }
+
+  footer {
+    margin-top: 48px; padding-top: 20px;
+    border-top: 1px solid var(--border);
+    font-family: var(--mono); font-size: 11px; color: var(--muted);
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="logo">⚡ <em>FunPay</em> Boost</div>
+  <span class="doc-type">Политика конфиденциальности</span>
+</div>
+
+<div class="container">
+
+  <h1>Политика конфиденциальности</h1>
+  <div class="meta">
+    Расширение для браузера Google Chrome · Последнее обновление: февраль 2025
+  </div>
+
+  <div class="highlight-box">
+    ✦ Коротко: FunPay Boost не собирает, не передаёт и не продаёт никакие персональные данные пользователей. Все данные хранятся исключительно на вашем устройстве.
+  </div>
+
+  <h2>1. Общие положения</h2>
+  <p>Настоящая Политика конфиденциальности описывает порядок обработки данных расширением FunPay Boost (далее — «Расширение») для браузера Google Chrome.</p>
+  <p>Используя Расширение, вы соглашаетесь с условиями настоящей Политики. Если вы не согласны с какими-либо условиями — пожалуйста, удалите Расширение.</p>
+
+  <h2>2. Какие данные обрабатывает Расширение</h2>
+  <p>Расширение хранит следующие данные <strong>локально на вашем устройстве</strong> через стандартный механизм <code>chrome.storage.local</code>:</p>
+  <ul>
+    <li>Выбранная тема оформления и цвет акцента</li>
+    <li>Пользовательские шаблоны ответов (текст, созданный самим пользователем)</li>
+    <li>Настройки уведомлений (включены/выключены)</li>
+    <li>Токен Telegram-бота и Chat ID (если пользователь настраивает Telegram-уведомления)</li>
+    <li>Настройки автоподнятия лотов (интервал, включено/выключено)</li>
+    <li>Статистика использования: счётчики заказов, поднятий, сообщений, заработка — вводятся и хранятся только на устройстве пользователя</li>
+    <li>PRO-код активации</li>
+  </ul>
+
+  <h2>3. Чего Расширение НЕ делает</h2>
+  <ul>
+    <li>Не собирает и не передаёт данные аккаунта FunPay (логин, пароль, личные данные)</li>
+    <li>Не читает и не сохраняет содержимое ваших переписок и заказов</li>
+    <li>Не отправляет никакие данные на серверы разработчика</li>
+    <li>Не использует аналитические трекеры (Google Analytics и т.п.)</li>
+    <li>Не передаёт данные третьим лицам в каких-либо целях</li>
+    <li>Не собирает данные о местоположении, финансовую или медицинскую информацию</li>
+  </ul>
+
+  <h2>4. Доступ к сайтам</h2>
+  <p>Расширение запрашивает доступ только к двум доменам:</p>
+  <ul>
+    <li><strong>funpay.com</strong> — основной сайт, на котором работает Расширение. Доступ необходим для внедрения интерфейса, тёмной темы, перехвата событий новых заказов и сообщений.</li>
+    <li><strong>api.telegram.org</strong> — используется исключительно для отправки уведомлений через Telegram-бот, настроенный самим пользователем. Расширение обращается к этому домену только при условии, что пользователь самостоятельно ввёл токен своего бота.</li>
+  </ul>
+
+  <h2>5. Telegram-уведомления</h2>
+  <p>Функция Telegram-уведомлений является опциональной и полностью контролируется пользователем:</p>
+  <ul>
+    <li>Пользователь самостоятельно создаёт Telegram-бота через @BotFather</li>
+    <li>Токен бота и Chat ID вводятся пользователем и хранятся только локально в браузере</li>
+    <li>Расширение использует эти данные исключительно для отправки уведомлений напрямую через официальный API Telegram</li>
+    <li>Разработчик Расширения не имеет доступа к токенам или Chat ID пользователей</li>
+  </ul>
+
+  <h2>6. Шрифты и внешние ресурсы</h2>
+  <p>Интерфейс попапа расширения использует шрифты, загружаемые с серверов Google Fonts (fonts.googleapis.com). Это стандартная практика для веб-приложений. При загрузке шрифтов Google может получить ваш IP-адрес в соответствии со своей <a href="https://policies.google.com/privacy" style="color:var(--accent)">политикой конфиденциальности</a>. Никаких других внешних ресурсов Расширение не загружает.</p>
+
+  <h2>7. Безопасность данных</h2>
+  <p>Все настройки хранятся в защищённом хранилище браузера (<code>chrome.storage.local</code>), доступном только данному Расширению. Данные не покидают ваше устройство, за исключением Telegram-уведомлений, отправляемых по вашей инициативе.</p>
+
+  <h2>8. Права пользователя</h2>
+  <p>Вы можете в любой момент:</p>
+  <ul>
+    <li>Удалить все данные Расширения — через кнопку «Сбросить статистику» в настройках или удалив Расширение из браузера</li>
+    <li>Отключить Telegram-уведомления и удалить токен бота из настроек</li>
+    <li>Полностью удалить Расширение — все локальные данные будут уничтожены автоматически</li>
+  </ul>
+
+  <h2>9. Дети</h2>
+  <p>Расширение предназначено для пользователей торговой платформы FunPay и не направлено на сбор данных лиц младше 18 лет.</p>
+
+  <h2>10. Изменения политики</h2>
+  <p>В случае внесения существенных изменений в настоящую Политику, мы уведомим пользователей через обновление Расширения. Дата последнего обновления указана в заголовке документа.</p>
+
+  <h2>11. Контакты</h2>
+  <div class="contact-box">
+    По вопросам конфиденциальности и работы Расширения обращайтесь в Telegram-канал:<br><br>
+    📢 <a href="https://t.me/FunPayBoosts">t.me/FunPayBoosts</a>
+  </div>
+
+  <footer>
+    © 2025 FunPay Boost · Политика конфиденциальности · Все права защищены
+  </footer>
+
+</div>
+</body>
+</html>
