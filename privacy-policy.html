@@ -1,209 +1,339 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Политика конфиденциальности — FunPay Boost</title>
-<style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-  :root {
-    --bg: #0b0b14;
-    --card: #0f0f1c;
-    --border: #1e1e32;
-    --accent: #ff9000;
-    --text: #e8eaf6;
-    --muted: #7070a0;
-    --mono: 'Courier New', monospace;
-  }
-
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: Georgia, 'Times New Roman', serif;
-    font-size: 15px;
-    line-height: 1.8;
-    padding: 0;
-    margin: 0;
-  }
-
-  .top-bar {
-    background: #0d0d1a;
-    border-bottom: 1px solid var(--border);
-    padding: 14px 40px;
-    display: flex; align-items: center; gap: 12px;
-  }
-  .top-bar .logo {
-    font-family: var(--mono); font-size: 16px; font-weight: bold;
-  }
-  .top-bar .logo em { color: var(--accent); font-style: normal; }
-  .top-bar .doc-type {
-    font-family: var(--mono); font-size: 11px; color: var(--muted);
-    border: 1px solid var(--border); padding: 2px 10px; border-radius: 20px;
-  }
-
-  .container {
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 48px 40px 80px;
-  }
-
-  h1 {
-    font-family: var(--mono);
-    font-size: 22px; font-weight: bold;
-    color: var(--accent); margin-bottom: 6px;
-  }
-  .meta {
-    font-family: var(--mono); font-size: 11px; color: var(--muted);
-    margin-bottom: 36px; padding-bottom: 20px;
-    border-bottom: 1px solid var(--border);
-  }
-
-  h2 {
-    font-family: var(--mono);
-    font-size: 13px; font-weight: bold;
-    color: var(--accent); text-transform: uppercase;
-    letter-spacing: 1.5px; margin: 36px 0 14px;
-    padding-left: 12px;
-    border-left: 3px solid var(--accent);
-  }
-
-  p { margin-bottom: 14px; color: var(--text); }
-
-  ul {
-    margin: 0 0 14px 0; padding: 0;
-    list-style: none;
-  }
-  ul li {
-    padding: 5px 0 5px 20px;
-    position: relative; color: var(--text);
-  }
-  ul li::before {
-    content: '—';
-    position: absolute; left: 0;
-    color: var(--accent); font-family: var(--mono);
-  }
-
-  .highlight-box {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-left: 3px solid var(--accent);
-    border-radius: 8px;
-    padding: 16px 20px;
-    margin: 20px 0;
-    font-family: var(--mono); font-size: 13px;
-    color: var(--text); line-height: 1.7;
-  }
-
-  .contact-box {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 20px 24px;
-    margin-top: 24px;
-    font-family: var(--mono); font-size: 13px;
-  }
-  .contact-box a { color: var(--accent); text-decoration: none; }
-  .contact-box a:hover { text-decoration: underline; }
-
-  footer {
-    margin-top: 48px; padding-top: 20px;
-    border-top: 1px solid var(--border);
-    font-family: var(--mono); font-size: 11px; color: var(--muted);
-    text-align: center;
-  }
-</style>
-</head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — FunPay Boost</title>
+  <style>
+    :root {
+      --bg: #0b1017;
+      --card: #111924;
+      --border: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #10b981;
+      --accent-soft: rgba(16, 185, 129, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .header {
+      background: var(--card);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      color: #ffffff;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .lang-nav {
+      display: flex;
+      gap: 10px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+    }
+    .lang-nav a {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 8px;
+      background: #172230;
+      border: 1px solid var(--border);
+      color: #f8fafc;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .lang-nav a:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px 28px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 19px;
+      color: #ffffff;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+    h3 {
+      margin: 16px 0 8px;
+      font-size: 15px;
+      color: var(--accent);
+    }
+    p { margin: 8px 0; color: var(--text); font-size: 14.5px; }
+    ul { margin: 8px 0 12px 20px; padding: 0; }
+    li { margin-bottom: 6px; font-size: 14.5px; color: var(--text); }
+    code {
+      background: #090d14;
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+      color: #38bdf8;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 13.5px;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #0d141e;
+      color: #ffffff;
+      font-weight: 700;
+    }
+    .highlight {
+      background: rgba(16, 185, 129, 0.08);
+      border-left: 4px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 0 10px 10px 0;
+      margin: 12px 0;
+    }
+    a { color: #38bdf8; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 28px;
+    }
+  </style>
+<script src="/_aistudio-iframe.js?v=b4dec409"></script></head>
 <body>
+  <div class="wrap">
+    <div class="header">
+      <div class="badge">Chrome Web Store Compliant · Privacy Policy</div>
+      <h1>Privacy Policy — FunPay Boost</h1>
+      <div class="meta">
+        <strong>Extension Name:</strong> FunPay Boost (Chrome Web Store ID: <code>clolhjcmdcodlpegngpiihcomnhalmgg</code>)<br />
+        <strong>Effective Date:</strong> December 10, 2026 &nbsp;·&nbsp; <strong>Last Updated:</strong> December 10, 2026<br />
+        <strong>Developer Contact:</strong> <a href="mailto:undone655@gmail.com">undone655@gmail.com</a> &nbsp;·&nbsp; Telegram: <a href="https://t.me/FunPayBoosts">@FunPayBoosts</a>
+      </div>
+      <div class="lang-nav">
+        <a href="#english">🇺🇸 English Version</a>
+        <a href="#russian">🇷🇺 Русская версия (Политика конфиденциальности)</a>
+      </div>
+    </div>
 
-<div class="top-bar">
-  <div class="logo">⚡ <em>FunPay</em> Boost</div>
-  <span class="doc-type">Политика конфиденциальности</span>
-</div>
+    <!-- ===================== ENGLISH VERSION ===================== -->
+    <div id="english">
+      <section>
+        <h2>1. Overview &amp; Scope</h2>
+        <p>
+          This Privacy Policy explains how the <strong>FunPay Boost</strong> browser extension ("the Extension", "we", "our")
+          collects, accesses, uses, stores, protects, and shares user data when you install and use the Extension on
+          <code>https://funpay.com</code>.
+        </p>
+        <div class="highlight">
+          <strong>Core Commitment:</strong> FunPay Boost does <strong>not</strong> sell, rent, trade, or transfer user data to
+          advertisers, data brokers, or third parties for marketing, profiling, or creditworthiness purposes. All data access
+          occurs strictly to perform the user-requested seller productivity features on FunPay.com.
+        </div>
+      </section>
 
-<div class="container">
+      <section>
+        <h2>2. Data We Collect and Access</h2>
+        <p>Depending on the features you explicitly enable in the Extension settings, FunPay Boost accesses or processes the following categories of data:</p>
 
-  <h1>Политика конфиденциальности</h1>
-  <div class="meta">
-    Расширение для браузера Google Chrome · Последнее обновление: февраль 2025
+        <h3>2.1. Website Content &amp; User Communications on FunPay.com (Processed Locally)</h3>
+        <ul>
+          <li><strong>Order &amp; Lot Data:</strong> Order IDs, lot titles, order statuses (paid/closed), prices, and buyer usernames displayed on <code>funpay.com</code> pages you visit or open in your authenticated browser session.</li>
+          <li><strong>Chat Messages &amp; Reviews:</strong> Incoming/outgoing buyer messages in your <code>funpay.com/chat</code> conversations and buyer reviews on your seller profile, read locally in your browser to trigger notifications, quick templates, automatic delivery, review auto-replies, and on-demand translation.</li>
+          <li><strong>Note on Cookies &amp; Passwords:</strong> FunPay Boost <strong>never</strong> reads, collects, logs, or transmits your FunPay password, payment card details, or session cookies to any external server.</li>
+        </ul>
+
+        <h3>2.2. User Settings &amp; Local Configuration</h3>
+        <ul>
+          <li>Selected UI theme, custom CSS, custom cursor preference, quick reply templates, Mini-CRM buyer notes/tags, auto-delivery product inventory/rules, auto-raise schedule, and notification preferences.</li>
+          <li><strong>Optional Telegram Integration Credentials:</strong> If you choose to enable Telegram notifications and two-way replies, you enter your own Telegram Bot Token and Telegram Chat ID. These credentials are stored exclusively in local browser storage (<code>chrome.storage.local</code>) and are never sent to the FunPay Boost backend server.</li>
+        </ul>
+
+        <h3>2.3. License &amp; Optional Cloud Backup Data (Sent to FunPay Boost Server)</h3>
+        <ul>
+          <li><strong>PRO License Key &amp; Anonymous Device ID:</strong> If you activate an optional PRO subscription key, the Extension sends your license key and a randomly generated anonymous browser identifier (<code>fpb_device_id</code>) to our licensing server solely to verify subscription validity and enforce the 2-device limit.</li>
+          <li><strong>Optional Manual Cloud Backup:</strong> Only when you explicitly click <em>"Save to Cloud"</em> in settings, your non-credential extension settings (theme, templates, CRM notes, automation rules — excluding your Telegram Bot Token) are uploaded to our server linked to your license key so you can restore them on another device.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. How We Use Your Data (Purpose of Processing)</h2>
+        <p>We process data strictly for the single purpose of providing FunPay seller productivity tools:</p>
+        <ul>
+          <li>Delivering desktop browser notifications and optional user-configured Telegram alerts for new orders and buyer messages.</li>
+          <li>Executing user-configured automations locally in the browser: auto-raising lots, auto-delivering digital items, auto-replying to reviews, and sending order confirmation reminders.</li>
+          <li>Translating chat messages and lot descriptions on demand when clicked by the user.</li>
+          <li>Customizing the visual appearance of FunPay.com (dark themes, custom CSS, profit calculator on lot editing forms).</li>
+          <li>Validating optional PRO license keys and channel access codes, and restoring user-initiated cloud backups.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Data Sharing &amp; Third-Party Services</h2>
+        <p>
+          We do <strong>not</strong> sell or share your personal data with third parties for advertising or analytics.
+          Network requests leave your browser <strong>only</strong> to the endpoints required for features you use:
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Endpoint / Host</th>
+              <th>Data Transmitted</th>
+              <th>Purpose &amp; Trigger</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>https://funpay.com/*</code></td>
+              <td>Authenticated browser actions initiated by the user or enabled automations (e.g., raising lots, sending chat replies, delivering items, replying to reviews).</td>
+              <td>Core extension functionality on FunPay.com.</td>
+            </tr>
+            <tr>
+              <td><code>https://api.telegram.org/*</code></td>
+              <td>Order/message notification text and inline action commands, using the user's own Bot Token and Chat ID.</td>
+              <td><strong>Optional.</strong> Active only when the user enables Telegram notifications and configures their own bot.</td>
+            </tr>
+            <tr>
+              <td><code>https://translate.googleapis.com/*</code></td>
+              <td>Text of a specific chat message or lot field selected for translation.</td>
+              <td><strong>On-demand.</strong> Triggered only when the user clicks "Translate" or uses lot RU→EN auto-translation.</td>
+            </tr>
+            <tr>
+              <td><code>https://funpayserver-dky0.onrender.com/*</code><br />(and backup <code>*.onrender.com</code> / <code>*.railway.app</code> / <code>*.koyeb.app</code>)</td>
+              <td>PRO license key, anonymous <code>fpb_device_id</code>, and optional manual cloud backup JSON.</td>
+              <td>License verification, retrieving active Telegram channel access codes, and user-initiated settings backup/restore.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>5. Data Storage, Security &amp; Retention</h2>
+        <ul>
+          <li><strong>Local Storage:</strong> All templates, themes, CRM tags/notes, auto-delivery keys, and optional Telegram credentials are stored locally on your computer via Chrome's <code>chrome.storage.local</code> API. They remain until you clear extension data or uninstall the Extension.</li>
+          <li><strong>Server-Side Storage:</strong> License keys, anonymous device bindings, and optional cloud settings backups are stored in an access-controlled Supabase database accessed exclusively via HTTPS/TLS by our backend server.</li>
+          <li><strong>Retention Period:</strong> Server-side license records are retained for the active duration of the license and up to 12 months afterward for support/anti-abuse purposes, or deleted immediately upon user request.</li>
+          <li><strong>Security Measures:</strong> All external communications use encrypted HTTPS (TLS). The Extension does not execute remotely hosted JavaScript code (100% Manifest V3 compliant).</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>6. Browser Permissions Disclosure</h2>
+        <ul>
+          <li><code>storage</code> — Stores extension preferences, templates, CRM notes, and automation rules locally on the user's device.</li>
+          <li><code>notifications</code> — Displays desktop push notifications for new orders, incoming messages, and low-stock alerts.</li>
+          <li><code>alarms</code> — Schedules periodic checks for auto-raising lots, new orders, and reviews in the Manifest V3 service worker.</li>
+          <li><code>tabs</code> — Locates open <code>funpay.com</code> tabs to coordinate auto-raising, theme updates, and review replies without reading unrelated websites or browser history.</li>
+          <li><code>scripting</code> — Executes bundled local scripts strictly on <code>funpay.com</code> pages to submit seller review replies and apply themes.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>7. Google Chrome Web Store User Data Policy (Limited Use)</h2>
+        <p>
+          The use of information received from Chrome APIs and web pages by <strong>FunPay Boost</strong> adheres strictly to the
+          <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq" target="_blank" rel="noopener noreferrer">
+            Chrome Web Store User Data Policy
+          </a>, including the <strong>Limited Use</strong> requirements:
+        </p>
+        <ul>
+          <li>Data is never used for personalized advertising, retargeting, or user profiling.</li>
+          <li>Data is never transferred to third parties except as necessary to provide user-requested features (Telegram bot delivery, Google Translate translation, or license validation).</li>
+          <li>Data is never read by humans unless you explicitly request technical support and provide it voluntarily.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>8. Your Rights &amp; Data Deletion</h2>
+        <ul>
+          <li><strong>Delete Local Data:</strong> You can clear all locally stored data at any time by uninstalling the Extension from <code>chrome://extensions</code> or clearing its storage in Chrome settings.</li>
+          <li><strong>Delete Server Data:</strong> To request deletion of your PRO license record, device binding, or cloud settings backup, email us at <a href="mailto:undone655@gmail.com">undone655@gmail.com</a> or contact support via Telegram <a href="https://t.me/FunPayBoosts">@FunPayBoosts</a>. Requests are processed within 7 business days.</li>
+          <li><strong>Changes to This Policy:</strong> If we make material changes to this Privacy Policy, we will update the "Last Updated" date above and publish the updated policy at this URL.</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- ===================== RUSSIAN VERSION ===================== -->
+    <div id="russian" style="margin-top: 36px;">
+      <section>
+        <h2>Политика конфиденциальности — FunPay Boost (RU)</h2>
+        <p><strong>Дата вступления в силу:</strong> 10 декабря 2026 г. &nbsp;·&nbsp; <strong>Контакт разработчика:</strong> <a href="mailto:undone655@gmail.com">undone655@gmail.com</a>, Telegram: <a href="https://t.me/FunPayBoosts">@FunPayBoosts</a>.</p>
+
+        <h3>1. Какие данные собираются и обрабатываются</h3>
+        <ul>
+          <li><strong>Данные на сайте FunPay.com (локально в браузере):</strong> номера и статусы заказов, названия лотов, ники покупателей, текст сообщений в чате и отзывы на вашем профиле <code>funpay.com</code>. Расширение <strong>не собирает</strong> пароли, платёжные реквизиты и не передаёт ваши cookies FunPay третьим лицам.</li>
+          <li><strong>Настройки пользователя (локально в <code>chrome.storage.local</code>):</strong> тема оформления, быстрые шаблоны, заметки Мини-CRM, список товаров для автовыдачи, расписание автоподнятия, а также (опционально) токен и Chat ID вашего собственного Telegram-бота.</li>
+          <li><strong>Лицензия и облачный бэкап (на сервере FunPay Boost):</strong> при активации PRO-ключа передаётся сам ключ и случайно сгенерированный анонимный идентификатор браузера (<code>fpb_device_id</code>) для проверки подписки и лимита устройств (до 2 устройств). При ручном нажатии «Сохранить в облако» на сервер сохраняется резервная копия настроек (без токена Telegram-бота).</li>
+        </ul>
+
+        <h3>2. Цели обработки данных</h3>
+        <ul>
+          <li>Отправка уведомлений о новых заказах и сообщениях (в браузере и через личного Telegram-бота пользователя).</li>
+          <li>Выполнение настроенной пользователем автоматизации на <code>funpay.com</code> (автовыдача товаров, автоподнятие лотов, автоответы на отзывы, напоминания о подтверждении заказа).</li>
+          <li>Перевод сообщений в чате и описаний лотов по запросу пользователя.</li>
+          <li>Проверка статуса подписки PRO и восстановление настроек из облачного бэкапа по запросу пользователя.</li>
+        </ul>
+
+        <h3>3. Хранение и передача данных третьим лицам</h3>
+        <p>Мы <strong>не продаём и не передаём</strong> пользовательские данные рекламным сетям, брокерам данных или сторонним аналитическим сервисам. Запросы с устройства пользователя отправляются исключительно на следующие адреса:</p>
+        <ul>
+          <li><code>https://funpay.com/*</code> — для работы функций расширения на сайте FunPay.</li>
+          <li><code>https://api.telegram.org/*</code> — только если пользователь сам включил Telegram-уведомления и указал токен своего бота.</li>
+          <li><code>https://translate.googleapis.com/*</code> — только в момент нажатия кнопки перевода сообщения или автоперевода текста лота.</li>
+          <li><code>https://funpayserver-dky0.onrender.com/*</code> (и резервные домены сервера) — для проверки PRO-ключа, получения актуального кода доступа и ручного облачного бэкапа настроек.</li>
+        </ul>
+
+        <h3>4. Сроки хранения и удаление данных</h3>
+        <ul>
+          <li><strong>Локальные данные</strong> хранятся в браузере пользователя до очистки хранилища или удаления расширения.</li>
+          <li><strong>Данные на сервере</strong> (ключ подписки, анонимный ID устройства и облачный бэкап) хранятся в защищённой базе данных по протоколу HTTPS на период действия подписки и до 12 месяцев после окончания, либо удаляются немедленно по запросу.</li>
+          <li><strong>Запрос на удаление:</strong> напишите на <a href="mailto:undone655@gmail.com">undone655@gmail.com</a> или в Telegram <a href="https://t.me/FunPayBoosts">@FunPayBoosts</a> — все серверные данные будут удалены в течение 7 рабочих дней.</li>
+        </ul>
+      </section>
+    </div>
+
+    <footer>
+      © 2026 FunPay Boost · Privacy Policy for Chrome Web Store
+    </footer>
   </div>
-
-  <div class="highlight-box">
-    ✦ Коротко: FunPay Boost не собирает, не передаёт и не продаёт никакие персональные данные пользователей. Все данные хранятся исключительно на вашем устройстве.
-  </div>
-
-  <h2>1. Общие положения</h2>
-  <p>Настоящая Политика конфиденциальности описывает порядок обработки данных расширением FunPay Boost (далее — «Расширение») для браузера Google Chrome.</p>
-  <p>Используя Расширение, вы соглашаетесь с условиями настоящей Политики. Если вы не согласны с какими-либо условиями — пожалуйста, удалите Расширение.</p>
-
-  <h2>2. Какие данные обрабатывает Расширение</h2>
-  <p>Расширение хранит следующие данные <strong>локально на вашем устройстве</strong> через стандартный механизм <code>chrome.storage.local</code>:</p>
-  <ul>
-    <li>Выбранная тема оформления и цвет акцента</li>
-    <li>Пользовательские шаблоны ответов (текст, созданный самим пользователем)</li>
-    <li>Настройки уведомлений (включены/выключены)</li>
-    <li>Токен Telegram-бота и Chat ID (если пользователь настраивает Telegram-уведомления)</li>
-    <li>Настройки автоподнятия лотов (интервал, включено/выключено)</li>
-    <li>Статистика использования: счётчики заказов, поднятий, сообщений, заработка — вводятся и хранятся только на устройстве пользователя</li>
-    <li>PRO-код активации</li>
-  </ul>
-
-  <h2>3. Чего Расширение НЕ делает</h2>
-  <ul>
-    <li>Не собирает и не передаёт данные аккаунта FunPay (логин, пароль, личные данные)</li>
-    <li>Не читает и не сохраняет содержимое ваших переписок и заказов</li>
-    <li>Не отправляет никакие данные на серверы разработчика</li>
-    <li>Не использует аналитические трекеры (Google Analytics и т.п.)</li>
-    <li>Не передаёт данные третьим лицам в каких-либо целях</li>
-    <li>Не собирает данные о местоположении, финансовую или медицинскую информацию</li>
-  </ul>
-
-  <h2>4. Доступ к сайтам</h2>
-  <p>Расширение запрашивает доступ только к двум доменам:</p>
-  <ul>
-    <li><strong>funpay.com</strong> — основной сайт, на котором работает Расширение. Доступ необходим для внедрения интерфейса, тёмной темы, перехвата событий новых заказов и сообщений.</li>
-    <li><strong>api.telegram.org</strong> — используется исключительно для отправки уведомлений через Telegram-бот, настроенный самим пользователем. Расширение обращается к этому домену только при условии, что пользователь самостоятельно ввёл токен своего бота.</li>
-  </ul>
-
-  <h2>5. Telegram-уведомления</h2>
-  <p>Функция Telegram-уведомлений является опциональной и полностью контролируется пользователем:</p>
-  <ul>
-    <li>Пользователь самостоятельно создаёт Telegram-бота через @BotFather</li>
-    <li>Токен бота и Chat ID вводятся пользователем и хранятся только локально в браузере</li>
-    <li>Расширение использует эти данные исключительно для отправки уведомлений напрямую через официальный API Telegram</li>
-    <li>Разработчик Расширения не имеет доступа к токенам или Chat ID пользователей</li>
-  </ul>
-
-  <h2>6. Шрифты и внешние ресурсы</h2>
-  <p>Интерфейс попапа расширения использует шрифты, загружаемые с серверов Google Fonts (fonts.googleapis.com). Это стандартная практика для веб-приложений. При загрузке шрифтов Google может получить ваш IP-адрес в соответствии со своей <a href="https://policies.google.com/privacy" style="color:var(--accent)">политикой конфиденциальности</a>. Никаких других внешних ресурсов Расширение не загружает.</p>
-
-  <h2>7. Безопасность данных</h2>
-  <p>Все настройки хранятся в защищённом хранилище браузера (<code>chrome.storage.local</code>), доступном только данному Расширению. Данные не покидают ваше устройство, за исключением Telegram-уведомлений, отправляемых по вашей инициативе.</p>
-
-  <h2>8. Права пользователя</h2>
-  <p>Вы можете в любой момент:</p>
-  <ul>
-    <li>Удалить все данные Расширения — через кнопку «Сбросить статистику» в настройках или удалив Расширение из браузера</li>
-    <li>Отключить Telegram-уведомления и удалить токен бота из настроек</li>
-    <li>Полностью удалить Расширение — все локальные данные будут уничтожены автоматически</li>
-  </ul>
-
-  <h2>9. Дети</h2>
-  <p>Расширение предназначено для пользователей торговой платформы FunPay и не направлено на сбор данных лиц младше 18 лет.</p>
-
-  <h2>10. Изменения политики</h2>
-  <p>В случае внесения существенных изменений в настоящую Политику, мы уведомим пользователей через обновление Расширения. Дата последнего обновления указана в заголовке документа.</p>
-
-  <h2>11. Контакты</h2>
-  <div class="contact-box">
-    По вопросам конфиденциальности и работы Расширения обращайтесь в Telegram-канал:<br><br>
-    📢 <a href="https://t.me/FunPayBoosts">t.me/FunPayBoosts</a>
-  </div>
-
-  <footer>
-    © 2025 FunPay Boost · Политика конфиденциальности · Все права защищены
-  </footer>
-
-</div>
 </body>
 </html>
